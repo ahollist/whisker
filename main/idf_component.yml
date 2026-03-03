@@ -1,0 +1,8 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf: '>=4.4'
+  esp_lvgl_port:
+    version: '*'
+  lvgl/lvgl: ^8
+  espressif/mqtt:
+    version: "*"
